@@ -25,7 +25,7 @@ function App() {
   async function fetchHistory() {
     try {
       const response = await fetch(
-        'http://127.0.0.1:8000/history'
+        'https://ai-phishing-detection-platform-7i4k.onrender.com/history'
       )
 
       const data = await response.json()
@@ -105,9 +105,7 @@ function App() {
 
     try {
       const response = await fetch(
-        `http://127.0.0.1:8000/scan?url=${encodeURIComponent(url)}`
-      )
-
+      `https://ai-phishing-detection-platform-7i4k.onrender.com/scan?url=${encodeURIComponent(url)}`
       const data = await response.json()
 
       // Display URL validation errors
